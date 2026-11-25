@@ -47,6 +47,7 @@ The finished parts are merged on `master` but not released on npm yet.
 
 ### After the data is in
 - [ ] Add the Bengali fields to the TypeScript interfaces
+- [ ] Add `LocalizedName` type for bilingual support
 - [ ] `allDivisionBn()` - Get all division names in Bengali
 - [ ] `allDistrictsBn()` - Get all district names in Bengali
 - [ ] `searchLocationsBn(query)` - Search using Bengali text
@@ -63,6 +64,7 @@ Focus: Add the 4th administrative level - unions. Issue: [#30](https://github.co
 - [ ] Compile union data (~4,500 unions) from the source named in the issue
 - [ ] Create `bd-union.json` with union, upazila, district, division fields
 - [ ] Add `Union` interface to types
+- [ ] Add `unionBn` Bengali names to union data
 
 ### New Functions
 - [ ] `allUnion()` - Get all union names
@@ -104,6 +106,7 @@ Focus: Add official BBS geocodes and latitude/longitude for divisions, districts
 - [ ] Add `lat`, `lng` fields to division data (central point)
 - [ ] Add `lat`, `lng` fields to district data
 - [ ] Add `lat`, `lng` fields to upazila data
+- [ ] Add `lat`, `lng` fields to thana data (not covered by #35, needs its own source)
 
 ### New Functions
 - [ ] `getCoordinates(location)` - Get lat/lng for any location
