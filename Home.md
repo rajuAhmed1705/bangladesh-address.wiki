@@ -4,7 +4,7 @@ Divisions, districts, upazilas and thanas of Bangladesh, in English and Bengali,
 
 [![npm version](https://img.shields.io/npm/v/@bangladeshi/bangladesh-address)](https://www.npmjs.com/package/@bangladeshi/bangladesh-address)
 
-This wiki describes version 3.1.0.
+This wiki describes version 3.2.0.
 
 **[Try the live demo](https://rajuahmed1705.github.io/bangladesh-address/)** to see the dropdowns work in your browser.
 
@@ -35,7 +35,7 @@ Upgrading from 2.x? Read the [Migration Guide](Migration-Guide) first.
 
 Every one of them has its Bengali name.
 
-The package also has data files without functions yet: 12 city corporations, 1,349 postal codes, official codes with centre coordinates, and the 2022 population of divisions and districts. See [Data files](API-Reference#data-files).
+The package also has data files without functions yet: 12 city corporations, 1,349 postal codes, official codes with centre coordinates, the 2022 population of divisions and districts, and the first records of a change history. See [Data files](API-Reference#data-files).
 
 ## Quick Example
 

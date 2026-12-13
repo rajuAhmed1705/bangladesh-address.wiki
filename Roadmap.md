@@ -2,7 +2,7 @@
 
 This page shows what `@bangladeshi/bangladesh-address` has today and what is planned. Every open item links to a GitHub issue you can pick up.
 
-## Current Version: v3.1.0
+## Current Version: v3.2.0
 
 ### What's Working
 - 8 divisions of Bangladesh
@@ -12,7 +12,7 @@ This page shows what `@bangladeshi/bangladesh-address` has today and what is pla
 - Bengali names for every division, district, upazila and thana
 - `suggest()`: one ranked search for English and Bengali names, with other spellings and typo tolerance
 - Other spellings for districts and divisions (`Barishal`, `Bogura`, `Cumilla`, `Jashore`, `Chittagong` and others)
-- Data files: 12 city corporations, 1,349 postal codes, official codes with centre coordinates, 2022 population
+- Data files: 12 city corporations, 1,349 postal codes, official codes with centre coordinates, 2022 population, the first records of the change history
 - Database dumps for MySQL, PostgreSQL, SQLite and MongoDB, with Bengali names
 - Raw JSON over CDN and an `llms.txt` summary for AI coding assistants
 - A [live demo](https://rajuahmed1705.github.io/bangladesh-address/) with its source in `examples/react-dropdown/`
@@ -25,6 +25,7 @@ Also exported: `upazilaData`, `thanaData`, `districtAliases`, `divisionAliases`.
 See the [API Reference](API-Reference) for each of them.
 
 ### Recently Completed
+- **v3.2.0** - `bd-changes.json`: the first records of the change history, each with its official source ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58)); safer import commands in the docs of the database dumps
 - **v3.1.0** - `findUpazilas()` and `findThanas()` for names that exist in several districts, the spelling `Narayanganj Sadar` corrected, results returned as copies, a faster `suggest()`
 - **v3.0.1** - Fixed TypeScript error TS2732; `suggest()` finds another spelling that is incomplete or misspelled
 - **v3.0.0** - Bengali names for every location, `suggest()`, four new data files, a corrected upazila list (see the [Migration Guide](Migration-Guide))
@@ -109,7 +110,7 @@ These are not tied to a version number yet. Map data will be a separate package,
 
 ### Foundation
 - [x] Official codes and centre points, in v3.0.0 ([#35](https://github.com/rajuAhmed1705/bangladesh-address/issues/35))
-- [ ] History of administrative changes, each with its official source ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58))
+- [ ] History of administrative changes, each with its official source ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58)). The file and its first 2 records are in v3.2.0; the other changes named in the issue are open.
 
 ### Maps and location
 - [ ] Map data for divisions, districts and upazilas, small enough for the web ([#54](https://github.com/rajuAhmed1705/bangladesh-address/issues/54))

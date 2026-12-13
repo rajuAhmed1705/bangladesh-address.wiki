@@ -1,6 +1,6 @@
 # API Reference
 
-Every function of `@bangladeshi/bangladesh-address`, version 3.1.0. The results shown here were produced by that version.
+Every function of `@bangladeshi/bangladesh-address`, version 3.2.0. The results shown here were produced by that version.
 
 - [Rules for every function](#rules-for-every-function)
 - [Division functions](#division-functions)
@@ -546,7 +546,7 @@ These two are the data of the package itself, not copies. Do not change them.
 
 ## Data Files
 
-Plain JSON files inside the package at `build/json/`. There are no functions for postal codes, city corporations, coordinates or population yet; read the files.
+Plain JSON files inside the package at `build/json/`. There are no functions for postal codes, city corporations, coordinates, population or the change history yet; read the files.
 
 ```javascript
 const postal = require('@bangladeshi/bangladesh-address/build/json/bd-postal.json');
@@ -582,6 +582,9 @@ One record from each file:
 
 // bd-postal.json (1,349 records)
 { postcode: "1000", postOffice: "Dhaka GPO", thana: "Palton", district: "Dhaka", division: "Dhaka" }
+
+// bd-changes.json (2 records so far; since 3.2.0)
+{ date: "2026-05-18", type: "created", level: "upazila", name: "Mokamtola", district: "Bogra", from: ["Shibganj"], source: { type: "gazette", title: "Bangladesh Gazette, Extraordinary, 12 August 2026", url: "https://www.dpp.gov.bd/upload_file/gazettes/62632_37900.pdf" }, addedIn: "3.0.0" }
 ```
 
 Notes:
@@ -589,4 +592,5 @@ Notes:
 - `bd-geo.json` has a code and coordinates for 495 of the 496 upazilas.
 - City corporation names use the current official spelling of the source (`Barishal`, `Cumilla`), while their `district` and `division` use the spelling of the data.
 - In `bd-postal.json`, `thana` is the postal thana from the source. It is not always one of the 29 thanas of this package.
+- `bd-changes.json` records how the administrative units changed, each change with its official source. `type` is `created`, `renamed`, `split` or `upgraded`, and `source.type` is `gazette` or `official-list`. `date`, `district`, `division`, `from` and `addedIn` are optional; a record with a gazette always has a `date`. `addedIn` is the version of this package whose data first has the change, not the version in which the record was written. The file is not a complete history: the changes that are not recorded yet are listed in [issue #58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58).
 - How to load the files with `import`, and where the data comes from, is in the [README](https://github.com/rajuAhmed1705/bangladesh-address#data-files).

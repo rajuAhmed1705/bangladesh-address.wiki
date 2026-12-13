@@ -1,8 +1,15 @@
 # Migration Guide
 
+- [v3.1.0 to v3.2.0](#v310-to-v320)
 - [v3.0.x to v3.1.0](#v30x-to-v310)
 - [v2.x to v3.0.0](#migration-guide-v2x-to-v300)
 - [v1.x to v2.0.0](#migration-guide-v1x-to-v200)
+
+---
+
+# v3.1.0 to v3.2.0
+
+Nothing to change. Version 3.2.0 only adds a data file, `bd-changes.json`. See [Data files](API-Reference#data-files).
 
 ---
 
